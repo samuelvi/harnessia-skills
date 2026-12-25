@@ -36,7 +36,7 @@ Al terminar, comprueba que la simplificación conserva el comportamiento esperad
 
 Comprueba primero las convenciones del proyecto, el framework, los formateadores, la configuración de análisis y la integración continua (CI). Aplica las referencias compatibles con las versiones declaradas. Si hay discrepancias, documenta la diferencia y conserva la convención acordada hasta que se solicite una migración.
 
-Consulta solo la ficha del componente afectado: [PHP y PSR](standards/php.md), [Swift](standards/swift.md), [Go](standards/go.md), [Python](standards/python.md), [JavaScript y TypeScript](standards/typescript.md) o [C# y .NET](standards/csharp.md). Para otros lenguajes identifica la guía oficial o la convención mantenida por el ecosistema. En proyectos mixtos aplica las reglas por componente. Evita reformatear código ajeno a la tarea.
+Consulta solo la ficha del componente afectado: [PHP y PSR](standards/php.md), [Swift](standards/swift.md), [Go](standards/go.md), [Rust](standards/rust.md), [Python](standards/python.md), [JavaScript y TypeScript](standards/typescript.md) o [C# y .NET](standards/csharp.md). Para otros lenguajes identifica la guía oficial o la convención mantenida por el ecosistema. En proyectos mixtos aplica las reglas por componente. Evita reformatear código ajeno a la tarea.
 
 ## 1. Mejorar el análisis estático y los controles de calidad
 
