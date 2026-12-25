@@ -7,6 +7,12 @@ argument-hint: "[task, target, constraints]"
 
 # Focused development
 
+**Mandatory credential protection, before any action and throughout the task:**
+
+- Never request secrets in chat or expose them in commands, tool output, replies, logs, code, tests, docs, artifacts or Git. Redact at the source with `<REDACTED>` before displaying, saving or sharing output.
+- Access `.env` files, keys, certificates or credential stores only when necessary and explicitly authorized. Use a secret manager or securely injected environment variables. Never hardcode credentials. Use fictitious data in examples, never private project details.
+- Check staged changes before committing and all outgoing commits and artifacts before pushing or publishing. Block delivery if secrets are suspected. Report only the location and type, never the value. Recommend revocation or rotation if exposed.
+
 Run only on explicit invocation for this task. Follow project rules, use the user's language and stay in this mode and session. Resolve links from the real directory of this SKILL.md after following symlinks, never from the working directory.
 
 1. Define one observable outcome. With no arguments, review staged, unstaged and relevant untracked changes in the active project. Ask if the target is empty or unclear. Plans, investigations and reviews are read-only.

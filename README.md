@@ -16,6 +16,8 @@ Empieza por `mid` si el cambio recorre un módulo. El modo determina la profundi
 
 Puedes combinar filtros: `solo PHP`, `solo producción`, `solo documentación`, `sin modificar archivos`. Pide por separado acciones como crear un commit, publicar o desplegar. Los planes se presentan en el chat; los borradores, comprobaciones puntuales y resultados provisionales siguen las [reglas de temporales](references/testing.md#comprobaciones-efímeras).
 
+**Protección de credenciales obligatoria en los tres modos.** El agente no debe pedir secretos por chat ni exponer sus valores. Solo puede acceder a archivos de credenciales cuando sea necesario y tenga autorización explícita. Debe ocultar los valores con `<REDACTED>` antes de mostrar o guardar cualquier salida y [detener la entrega](references/review.md#cierre) si sospecha una filtración. Estas instrucciones guían al agente; no instalan un detector de secretos ni un bloqueo automático en Git.
+
 ## Instalación
 
 Conserva el repositorio completo. Las referencias se resuelven desde la ubicación real de cada `SKILL.md`, después de seguir los enlaces simbólicos. Elige **una** vía por proyecto.
